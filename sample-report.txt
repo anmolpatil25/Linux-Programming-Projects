@@ -1,0 +1,29 @@
+============================
+System Report - Sat Nov  9 14:32:15 UTC 2025
+============================
+
+CPU Usage:
+%Cpu(s):  2.0 us,  1.0 sy,  0.0 ni, 96.5 id,  0.5 wa,  0.0 hi,  0.0 si,  0.0 st
+
+Memory Usage:
+              total        used        free      shared  buff/cache   available
+Mem:           7.8G        2.5G        3.9G        0.2G        1.4G        5.0G
+Swap:          2.0G        0.0G        2.0G
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        50G   15G   33G  32% /
+
+Top 5 Processes (by CPU):
+  PID COMMAND          %CPU
+ 2345 firefox          15.0
+ 3456 code             10.5
+ 1234 bash             2.0
+ 4567 python3          1.5
+ 5678 chrome           1.0
+
+Recent System Logs (last 50 lines):
+Nov  9 14:00:01 ubuntu CRON[2345]: (root) CMD (   cd / && run-parts --report /etc/cron.hourly)
+Nov  9 14:05:02 ubuntu kernel: [  123.456789] CPU: Core temperature above threshold, throttling
+...
+Report saved to /home/username/reports/system-report-2025-11-09.txt

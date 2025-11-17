@@ -1,0 +1,15 @@
+Demo Instructions for Professor:
+
+1. Open WSL terminal and navigate to project folder:
+   cd ~/log_analyzer_submission
+
+2. Make script executable:
+   chmod +x log_analyzer.sh
+
+3. Run the script:
+   ./log_analyzer.sh
+
+4. Open the generated report:
+   cat ~/reports/system-report-$(date +%F).txt
+
+5. Optional: Show screenshots in screenshots/ folder for visuals.
